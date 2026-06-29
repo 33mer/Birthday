@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birthday Star</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;700;800&family=Playfair+Display:wght@700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="page-shell">
+    <section id="app" class="stage dark-stage intro-mode" aria-live="polite">
+      <div class="noise"></div>
+      <div id="sparkles" class="sparkles"></div>
+      <div id="balloons" class="balloons"></div>
+      <div id="confetti" class="confetti"></div>
+
+      <div id="introCard" class="intro-card mac-card show">
+        <div class="mac-top tiny-top">
+          <div class="traffic"><span></span><span></span><span></span></div>
+          <span id="windowTitle" class="window-title">birthday-star.intro</span>
+          <div class="traffic right"><span></span><span></span><span></span></div>
+        </div>
+        <div class="gift-sticker" aria-hidden="true">
+          <div class="cake-pixel">
+            <img class="cake-gif" src="1.gif" alt="Birthday Cake">
+          </div>
+        </div>
+        <p class="eyebrow">A little note for you</p>
+        <h1 id="introTitle">It's your special day.</h1>
+        <p id="introSub" class="intro-sub hidden-text"></p>
+        <div id="introButtons" class="button-row" style="display:none;">
+          <button id="yesBtn" class="mini-btn primary-mini">Yes!</button>
+          <button id="noBtn" class="mini-btn ghost-mini">No</button>
+        </div>
+      </div>
+
+      <div id="loadingBox" class="loading-box hidden">
+        <div class="loading-track"><span></span></div>
+        <p id="loadingText">Setting everything up...</p>
+      </div>
+
+      <section id="partyScene" class="party-scene hidden">
+        <div class="light-string" aria-hidden="true">
+          <span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span
+            style="--i:3"></span><span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span
+            style="--i:7"></span><span style="--i:8"></span><span style="--i:9"></span><span style="--i:10"></span>
+        </div>
+        <div class="cat cat-left" aria-hidden="true">
+          <img src="2.png" alt="">
+        </div>
+
+        <div class="cat cat-right" aria-hidden="true">
+          <img src="3.png" alt="">
+        </div>
+        <div class="birthday-title-card">
+          <p>CELEBRATION MODE</p>
+          <h2>Happy Birthday</h2>
+          <span>A tiny celebration page made with lots of love.</span>
+        </div>
+        <button id="partyBtn" class="main-btn">Release the balloons</button>
+      </section>
+
+      <section id="cakeScene" class="cake-scene hidden">
+        <h2>Cake Time</h2>
+        <p>Cut the cake and make a wish</p>
+        <div id="cakePanel" class="cake-panel">
+          <h3 id="cakePanelTitle">Drag across the cake to cut it</h3>
+          <p id="cakeHint">Swipe through the highlighted area to complete the cut.</p>
+          <div id="dragHint" class="drag-hint">Drag here</div>
+          <div id="cakeBox" class="cake-box">
+            <div class="candle"></div>
+            <div id="cake" class="cake">
+              <div class="cake-cut-line"></div>
+              <div class="cake-top"></div>
+              <div class="cake-mid"></div>
+              <div class="cake-bottom"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="wishScene" class="wish-scene hidden">
+        <h2>Cake Time</h2>
+        <p>Cut the cake and make a wish</p>
+        <div class="wish-panel">
+          <div class="cute-gif-box">
+            <img src="4.gif" alt="cute gif">
+          </div>
+          <h3>Make A Wish</h3>
+          <p class="big-copy">Close your eyes and make a wish</p>
+          <p class="small-copy">When you're ready, tap the button below</p>
+          <button id="madeWishBtn" class="soft-btn">I Made My Wish</button>
+        </div>
+      </section>
+
+    <section id="cardsScene" class="cards-scene hidden">
+  <h2>Flip these birthday wishes</h2>
+  <p>Each card hides a little message.</p>
+
+  <div class="cards-panel">
+
+    <div class="wish-card" data-card="0">
+      <div class="card-face front">
+        <span class="wish-label">Wish</span>
+        <div class="card-gif">
+          <img src="5.gif" alt="wish gif 1">
+        </div>
+      </div>
+
+      <div class="card-face back">
+        <p>May your day be filled with laughter, love, and small moments that feel unforgettable.</p>
+        <button>Tap to flip back</button>
+      </div>
+    </div>
+
+    <div class="wish-card" data-card="1">
+      <div class="card-face front">
+        <span class="wish-label">Wish</span>
+        <div class="card-gif">
+          <img src="6.gif" alt="wish gif 2">
+        </div>
+      </div>
+
+      <div class="card-face back">
+        <p>I hope this year brings calm, confidence, good surprises, and people who cheer for you loudly.</p>
+        <button>Tap to flip back</button>
+      </div>
+    </div>
+
+    <div class="wish-card" data-card="2">
+      <div class="card-face front">
+        <span class="wish-label">Wish</span>  
+        <div class="card-gif">
+          <img src="7.gif" alt="wish gif 3">
+        </div>
+      </div>
+
+      <div class="card-face back">
+        <p>You deserve joy that feels easy, memories that stay warm, and a year that treats you gently.</p>
+        <button>Tap to flip back</button>
+      </div>
+    </div>
+
+    <p id="wishStatus">Start flipping the wishes</p>
+    <div class="wish-progress"><span id="wishProgress"></span></div>
+    <button class="soft-btn hidden" id="finalMessageBtn">Open Final Message</button>
+
+
+  </div>
+</section>
+
+      <div id="letterModal" class="letter-modal hidden">
+        <div class="letter-window">
+          <div class="letter-top">
+            <div class="traffic"><span></span><span></span><span></span></div>
+            <span>birthday-star-letter.txt</span>
+            <button id="closeLetter" type="button">CLOSE</button>
+          </div>
+          <em>With lots of love</em>
+          <h2>Dear Birthday Star Basmola</h2>
+          <p>❤️كل سنة وإنتِ أحلى حاجة حصلتلي، وكل سنة وضحكتك هي أكتر حاجة بتطمن قلبي</p>
+          <p>عيد ميلادك بالنسبالي مش مجرد يوم، ده اليوم اللي الدنيا كسبت فيه أجمل وأحن إنسانة عرفتها. أتمنى السنة الجديدة تكون مليانة فرحة، ونجاح، وضحك، وكل حاجة نفسك فيها
+          </p>
+          <p>شكراً إنك موجودة في حياتي، وإنك بتخلي أي يوم عادي يبقى مميز بمجرد وجودك. نفسي أفضل جنبك في كل عيد ميلاد جاي، وأفضل السبب في ابتسامتك زي ما إنتِ السبب في سعادتي</p>
+          <p>❤️❤️كل سنة وإنتِ حبيبتي، وصاحبتي، وأجمل هدية ربنا رزقني بيها. بحبك أكتر مما الكلام يقدر يوصف، وإن شاء الله كل سنة نحتفل سوا وإحنا أقرب لبعض وأحسن من اللي قبلها</p>
+          <p class="with-love">With all my love,</p>
+          <h3>Always cheering for you</h3>
+          <button id="restartBtn" class="restart-btn">RESTART</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <audio id="bgMusic" src="song.mp3" preload="auto" loop></audio>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
